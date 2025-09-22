@@ -1,0 +1,83 @@
+.Head {
+    font-size: 35px;
+    text-align: center; /*จัดการposition text*/
+    }
+
+.header-form {
+    width: 140px;
+    }
+
+/*
+.image{
+    background-image: url(https://miro.medium.com/1*0HMd3UBqpu478hk_HbhEaA.png);
+    height: 10px;
+    width : 100vw;        
+    }
+        */
+.container {
+    width: 100%;
+    max-width: 800px; /*container มันจะยืดได้แค่ 640px max*/
+    margin-left: auto;
+    margin-right: auto;
+    background-color: whitesmoke;
+    padding: 20px;
+    box-sizing: border-box;
+    }
+
+.flex {
+    display: flex;
+    }
+
+.form-input {
+        margin-bottom: 5px;
+    }
+
+input.form,
+    textarea {
+        width: 100%;
+    }
+
+.center {
+    text-align: center;
+    }
+
+.button {
+    border: 0;
+    width: 50%;
+    height: 35px;
+    background-color: #2962FF;
+    color: white
+    }
+
+.message {
+    text-align: left;
+    background-color: lightgray;
+    padding:10px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+.message.success{
+    text-align: center;
+    background-color: lightgreen;
+    display: block;
+}
+
+.message.danger {
+    text-align: left;
+    background-color: lightcoral;
+    display: block;
+}
+
+@media screen and (max-width: 768px){
+    .flex {
+        flex-direction: column;
+    }
+    .Head{
+        font-size: 24px;
+    }
+
+    .button{
+        width: 100%;
+    }
+}

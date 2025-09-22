@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--css style-->
+    <link rel="stylesheet" href ="styles_sec.css">
+</head>
+<body>
+    <a href="user_sec.html">Edit the user information</a>
+    <div class = "container">
+    <div class = "image"></div>
+    <hr>
+    <div class = "Head">Register form</div>
+    <hr>
+    <!--Form submit-->
+    <div>
+        <div class="flex form-input"> <!--flexเพื่อเรียงของเป็นแถว(rowซ้ายไปขวา)-->
+        <div class = header-form>First Name</div>
+        <input class="form" name = 'firstname' type="text">
+        </div>
+        <div class="flex form-input">
+        <div class = header-form>Last Name</div>
+        <input class="form" name="lastname" type="text">
+        </div>
+        <div class="flex form-input">
+            <div class = header-form>Age</div>
+            <input class="form" name='age' type="number" min="1" max="99">
+        </div>
+        <div class="gender form-input">
+            <div class= "flex">
+            <div class = "header-form">
+            Gender
+            </div>
+            <div>
+                <input name="Gender" type="radio" value="male">
+                Male
+            </div>
+            <div>
+                <input name="Gender" type="radio" value="female">
+                Female
+            </div>
+            <div>
+                <input name="Gender" type="radio" value="other">
+                Other
+            </div>
+            </div>
+            <hr>
+            <div class = "form-input">
+                Interest information
+            </div>
+            <hr>
+            <div class = "form-input">
+                interest
+                <div>
+                    <div>
+                    <input name="Interest" type="checkbox" value="Front-End-Developer">
+                    Front-End-Developer
+                    </div>
+                    <div>
+                    <input name="Interest" type="checkbox" value="Back-End-Developer">
+                    Back-End-Developer
+                    </div>
+                    <div>
+                    <input name="Interest" type="checkbox" value="Full-Stack-Developer">
+                    Full-Stack-Developer
+                    </div>
+                    <br>
+                    <div class="form-input">
+                        Describe yourself
+                        <br>
+                        <textarea name = 'description'>"Text here"</textarea>
+                    </div>
+                    <div class = "form-input center">
+                        <div>
+                        <a href="https://www.youtube.com/watch?v=KCYxFXIAn_4&list=PLwZ0y9k-cYXCSSU3ujBqBWMbtZcW2OGkA&index=5" 
+                        target="_blank"> All lesson here
+                        </a>
+                        </div>
+                        <br>
+                        <div>
+                        <!-- value is text on button
+                        <input type="submit" value="Send information">
+                        -->
+                        <div id = "message" class="message">
+                        </div>
+                            <button onclick = "submitData()" class = "button">Send information</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script> <!-- เพิ่ม script axios เข้ามา-->
+    <script src="js_sec.js"></script>
+</body>
+</html>
